@@ -1,0 +1,5 @@
+node_modules/
+dist/
+rea-evidence/
+.DS_Store
+*.log
